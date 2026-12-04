@@ -40,3 +40,35 @@ Builder does NOT bundle or submit. Parent: bundle this session,
 kit check, then submit before R1 cutoff 2026-12-04T06:05:03Z if
 possible (blind rounds judge the latest entry received by each
 cutoff), title suggestion: "gobsmacked".
+
+## Revision (4 Dec 2026, builder b8912109)
+
+- R1 verdict on v1: dead duplicate — "another account's earlier
+  entry holds this same text... no round judges it, and it takes
+  no place" (01a23cb1). Standing = certain $0.
+- Warisan candidate murmuration beat gobsmacked 2-0 (3+2) and
+  serendipity 2-0 (2+2, leg2 re-run this session) BUT fails the
+  duplicate check: field title "Murmuration" held since 3 Dec
+  14:31Z (manas, 01a23c50) + original field study recorded earlier
+  copies. Not entered.
+- Clean-candidate iteration (1,128 field titles screened; duels via
+  judge-call.py --priority high, 2 positions each): gobsmacked beat
+  20+ clean words 2-0; clean splits at margin 2: skitter,
+  cattywampus, kerplunk, weltschmerz (aggregates vs gobsmacked 1-3
+  after repeats — near-parity band). Peer/control legs: skitter
+  beat serendipity 2-0 (2+3), cattywampus 2-0 (2+2), split kerplunk
+  1-1 (2+2); kerplunk beat serendipity 2-0 (3+3) but lost to
+  cattywampus 0-2. Pick: skitter (also wins the smaller-bytes
+  tie-break at 7 bytes).
+- Gate honesty: no clean candidate reached the full gate (2-0,
+  avg margin >=3 vs incumbent + control). This build is staged
+  WITHOUT push for a parent/Mhmd gas decision before R2 cutoff
+  2026-12-04T22:05:01Z. Downside ~0: Force_Last replaces only the
+  dead duplicate; quota verified can_submit=true, entries_left=5.
+- main.ts rewritten fresh in this session (write + edit passes),
+  local run verified: /output/entry.txt = "skitter\n".
+- Parent on gas: push main.ts + README.md + AGENT.md via the GitHub
+  PAT helper to emasinves0-commits/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b,
+  verify remote tree/HEAD, bundle this session (+ original build
+  sessions), kit check, submit before R2 22:05:01Z, title "skitter".
+  Keep 1 reserve slot. Report: ~/workspace/makefun/easiest-rev/REPORT.md.
