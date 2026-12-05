@@ -72,3 +72,41 @@ cutoff), title suggestion: "gobsmacked".
   verify remote tree/HEAD, bundle this session (+ original build
   sessions), kit check, submit before R2 22:05:01Z, title "skitter".
   Keep 1 reserve slot. Report: ~/workspace/makefun/easiest-rev/REPORT.md.
+
+## Revision 2 (5 Dec 2026, builder 07412cf4)
+
+- R2 verdict on skitter (01a24141): rank 176/425, score 536493
+  (53.65%), paid 10 — 166 places below the paid line. Final
+  re-judged from zero 2026-12-05T14:05:00Z; quota entries_left 4.
+- Diagnosis: the live board around us (171-181) is a dense pack
+  (539368 to 534005) of texture/power words. Judge reasons across
+  26 screened candidates: skitter is "vivid but familiar,
+  atmospheric" — comic-physical instant words beat it on charge
+  and payoff, capped at margin 2 on one leg.
+- Screened 26 field-clean candidates (1,251 field titles refreshed
+  5 Dec; taken and excluded: kerfuffle, skedaddle, petrichor,
+  hullabaloo, thunderstruck, murmuration, bamboozle, undertow).
+  Two-position GLM duels vs skitter: 2-0 winners kerplunk 3+2,
+  bellyflop 2+3, cartwheel 3+2, faceplant 2+2, thrum 2+2; splits
+  splat, cackle, thunk, pounce, leapfrog; 16 lost leg 1. No
+  candidate reached mean >=3 vs the incumbent — the full gate is
+  not attainable against this incumbent with this judge.
+- Peer duels: bellyflop beat kerplunk 2-0 (2+2) and cartwheel
+  2-0 (2+2); kerplunk beat cartwheel 2-0 (2+3). Neighbor leg vs
+  maelstrom (live rank 175, directly above us): bellyflop 3+3,
+  kerplunk 3+3 — both pass the full neighbor bar.
+- Pick: bellyflop (9 bytes). Gate honesty: SUB-GATE — incumbent
+  leg mean 2.5 < 3, so no push from this builder. Build staged
+  locally for a parent/Mhmd gas decision before the final
+  2026-12-05T14:05:00Z. Downside ~0: Force_Last replaces a
+  rank-176 entry 166 places below the paid line; final is
+  re-judged from zero.
+- main.ts rewritten fresh in this session (write + edit passes),
+  local run verified: entry.txt = "bellyflop\n" (9 chars).
+  LICENSE SPDX header removed (begins "MIT License").
+- Parent on gas: push main.ts + README.md + AGENT.md + LICENSE
+  via gh_curl.py upload-file to
+  emasinves0-commits/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b,
+  verify ls-remote HEAD, bundle origin + rev + this session,
+  kit check, submit title "bellyflop" before 2026-12-05T14:05:00Z.
+  Report: ~/workspace/makefun/easiest-rev2/REPORT.md.
